@@ -1,0 +1,5 @@
+{
+  "name": "ExamMixer AI",
+  "description": "A smart exam shuffling tool that uses Gemini AI to parse questions from text or images (preserving math and identifying color-coded answers), randomizes them, and exports to DOCX.",
+  "requestFramePermissions": []
+}
